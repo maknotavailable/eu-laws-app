@@ -1,0 +1,36 @@
+{
+  "name": "eu-rule",
+  "version": "0.1.0",
+  "description": "Git-based EU legislation tracker",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/server.ts",
+    "start": "node --env-file=.env src/server.ts",
+    "pipeline:discover": "node --env-file=.env src/pipeline/cli.ts discover",
+    "pipeline:fetch": "node --env-file=.env src/pipeline/cli.ts fetch",
+    "pipeline:parse": "node --env-file=.env src/pipeline/cli.ts parse",
+    "pipeline:commit": "node --env-file=.env src/pipeline/cli.ts commit",
+    "pipeline:discover-consolidated": "node --env-file=.env src/pipeline/cli.ts discover-consolidated",
+    "pipeline:commit-consolidated": "node --env-file=.env src/pipeline/cli.ts commit-consolidated",
+    "pipeline:discover-votes": "node --env-file=.env src/pipeline/cli.ts discover-votes",
+    "pipeline:commit-votes": "node --env-file=.env src/pipeline/cli.ts commit-votes",
+    "pipeline:sync": "node --env-file=.env src/pipeline/cli.ts sync",
+    "test": "node --test src/**/*.test.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "gray-matter": "^4.0.3",
+    "marked": "^17.0.5",
+    "minisearch": "^7.2.0",
+    "simple-git": "^3.33.0",
+    "turndown": "^7.2.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/turndown": "^5.0.6",
+    "typescript": "^6.0.2"
+  },
+  "volta": {
+    "node": "24.14.0"
+  }
+}

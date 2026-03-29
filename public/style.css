@@ -1,0 +1,277 @@
+/* EU Rule - Custom styles on top of Pico CSS */
+
+:root {
+  --eu-blue: #003399;
+  --eu-gold: #ffcc00;
+  --eu-light: #f0f4f8;
+  --eu-border: #d0d7de;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 2rem 0 3rem;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  color: var(--eu-blue);
+  margin-bottom: 0.5rem;
+}
+.hero p {
+  font-size: 1.1rem;
+  opacity: 0.8;
+  margin-bottom: 1.5rem;
+}
+
+/* Search form */
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.search-form input {
+  flex: 1;
+}
+
+/* Stats grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+.stats-grid article {
+  text-align: center;
+  padding: 1.5rem;
+}
+.stats-grid h3 {
+  font-size: 1.8rem;
+  color: var(--eu-blue);
+  margin-bottom: 0.25rem;
+}
+.stats-grid p {
+  margin: 0;
+  opacity: 0.7;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.badge.in-force {
+  background: #d4edda;
+  color: #155724;
+}
+.badge.repealed {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Table responsive */
+.table-responsive {
+  overflow-x: auto;
+}
+
+/* Filter form */
+.filter-form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: end;
+  margin-bottom: 1rem;
+}
+.filter-form select {
+  max-width: 200px;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+/* Regulation layout */
+.regulation-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+@media (max-width: 768px) {
+  .regulation-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.regulation-sidebar {
+  position: sticky;
+  top: 1rem;
+}
+
+.metadata-card {
+  padding: 1rem;
+  border: 1px solid var(--eu-border);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+.metadata-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: var(--eu-blue);
+}
+.metadata-card dl {
+  margin: 0;
+}
+.metadata-card dt {
+  font-weight: 600;
+  font-size: 0.85rem;
+  opacity: 0.7;
+  margin-top: 0.5rem;
+}
+.metadata-card dd {
+  margin: 0 0 0.25rem;
+}
+
+/* Table of contents */
+.toc-nav {
+  padding: 1rem;
+  border: 1px solid var(--eu-border);
+  border-radius: 8px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+.toc-nav h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--eu-blue);
+}
+.toc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.toc-list li {
+  padding: 0.2rem 0;
+}
+.toc-list li a {
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+.toc-list .toc-level-2 {
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+.toc-list .toc-level-3 {
+  padding-left: 1rem;
+}
+
+/* Regulation content */
+.regulation-content h1 {
+  font-size: 1.6rem;
+  color: var(--eu-blue);
+  border-bottom: 2px solid var(--eu-gold);
+  padding-bottom: 0.5rem;
+}
+.regulation-content h2 {
+  font-size: 1.3rem;
+  margin-top: 2rem;
+  color: var(--eu-blue);
+}
+.regulation-content h3 {
+  font-size: 1.1rem;
+  margin-top: 1.5rem;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+  border-left: 3px solid var(--eu-blue);
+}
+.timeline-entry {
+  position: relative;
+  padding-bottom: 1.5rem;
+}
+.timeline-entry::before {
+  content: "";
+  position: absolute;
+  left: -2.45rem;
+  top: 0.3rem;
+  width: 12px;
+  height: 12px;
+  background: var(--eu-blue);
+  border-radius: 50%;
+}
+.timeline-date {
+  font-weight: 600;
+  color: var(--eu-blue);
+  font-size: 0.95rem;
+}
+.timeline-message {
+  margin: 0.25rem 0;
+}
+.timeline-hash {
+  opacity: 0.6;
+  font-family: monospace;
+}
+
+/* Diff */
+.diff-selector {
+  display: flex;
+  gap: 1rem;
+  align-items: end;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+.diff-view {
+  overflow-x: auto;
+}
+.diff-output {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  background: var(--eu-light);
+  padding: 1rem;
+  border-radius: 8px;
+}
+.diff-hunk {
+  color: #6f42c1;
+  font-weight: 600;
+  padding: 0.5rem 0;
+}
+.diff-add {
+  background: #d4edda;
+  color: #155724;
+}
+.diff-del {
+  background: #f8d7da;
+  color: #721c24;
+}
+.diff-ctx {
+  color: inherit;
+}
+
+/* Logo */
+.logo {
+  text-decoration: none;
+}
+
+/* Breadcrumb nav */
+nav[aria-label="breadcrumb"] ul {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  font-size: 0.9rem;
+}
+nav[aria-label="breadcrumb"] li:not(:last-child)::after {
+  content: " / ";
+  margin-left: 0.5rem;
+  opacity: 0.5;
+}
